@@ -7,8 +7,8 @@ that operationalizes it: methodologies that are usually run by hand in a
 spreadsheet, turned into repeatable, automated tools.
 
 These methods reflect real project-controls practice: recovered a programme
-from four months behind schedule to three weeks late, an 85%+ recovery,
-using the same EVM/CPM discipline this toolkit automates.
+from four months behind schedule to three weeks late, using the same
+EVM/CPM discipline this toolkit automates.
 
 **Background:** project controls and technical PM roles across engineering,
 industrial automation, and OT/IT delivery, including plant and
@@ -99,11 +99,14 @@ in MATLAB.
 A few fixes outside this toolkit too, merged into other people's codebases:
 documentation and example corrections in NVIDIA's OpenUSD learning
 repository, one of which grew to cover every affected lesson after the
-maintainer asked for the rest; a Huawei server spec correction in NetBox's
-device-type library, checked against the manufacturer's datasheet; a crash
-in LibreNMS, the network monitoring platform, when an APC UPS reported a
-malformed date, fixed with a regression test; and a phpIPAM API endpoint
-that returned an empty 500 error, traced to its root cause. Same habit as
+maintainer asked for the rest, and a later one so that a lesson's example
+runs when copied out of the page; a Huawei server spec correction in NetBox's
+device-type library, checked against the manufacturer's datasheet; in
+LibreNMS, the network monitoring platform, a crash when an APC UPS reported
+a malformed date, fixed with a regression test, and an IPMI settings page
+that failed to load; and in phpIPAM, an API endpoint that returned an empty
+500 error, traced to its root cause, and an undefined variable that flooded
+a device edit dialog with warnings. Same habit as
 the toolkit above: check the record against the source of truth, fix
 what's wrong.
 
