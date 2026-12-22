@@ -98,21 +98,17 @@ check the record against the source of truth, fix what's wrong.
 - **Salt** (configuration management): a logging documentation example that
   pointed readers at the wrong log format field.
 
-### Applied: data center practice models (synthetic data)
+### Applied: data center practice model (synthetic data)
 
-Two separate repos that apply the same methods to data center delivery.
-Everything in them is made up; they are practice models, not a record of
-real data center work.
+A separate repo that applies the same methods to data center delivery.
+Everything in it is made up; it's a practice model, not a record of real
+data center work.
 
 - [commissioning-readiness-gate](https://github.com/alexc-hue/commissioning-readiness-gate):
   per data hall, a ready / conditional / not-ready verdict with reasons for
   starting the next commissioning level (L1 to L5, strict sequencing),
   from the punch list, a design-load vs provisioned power and cooling
   check, and assets read from NetBox.
-- [facility-status-digital-twin](https://github.com/alexc-hue/facility-status-digital-twin):
-  CPM schedule status placed on a facility layout, built on the toolkit's
-  CPM and EVM engines: one OpenUSD block per activity, colored by status.
-  The facility is a grid of placeholder blocks, not a real data hall.
 
 ### Tools I work with
 
